@@ -1,0 +1,6 @@
+fraud_detection_milestone_2/*.csv filter=lfs diff=lfs merge=lfs -text
+fraudTest.csv filter=lfs diff=lfs merge=lfs -text
+PS_*.csv filter=lfs diff=lfs merge=lfs -text
+fraudTrain.csv filter=lfs diff=lfs merge=lfs -text
+paysim.csv filter=lfs diff=lfs merge=lfs -text
+paysim_milestone_2/*.csv filter=lfs diff=lfs merge=lfs -text
